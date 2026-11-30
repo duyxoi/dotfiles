@@ -1,0 +1,10 @@
+# theme = "rose-pine"
+font-family = "Inconsolata Nerd Font Mono Bold"
+font-size = 11
+background-opacity = 0.85 
+background-blur-radius = 0
+macos-titlebar-proxy-icon = hidden
+macos-titlebar-style = hidden
+title = ""
+cursor-opacity = 0.90 
+adjust-cursor-thickness = 1
